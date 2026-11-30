@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-30",
+ "signals": [],
+ "watchlist": [
+  {
+   "trend": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a",
+   "why": "Ticker cited in source: \u201cA $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder\u2019s share sale closi\u201d.",
+   "evidence": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder\u2019s share sale closing. - Stock Titan. A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder\u2019s share sale closing. \u00a0\u00a0 Stock Titan",
+   "confidence": 0.5,
+   "item_ids": [
+    "news:9d2fd75900395330"
+   ],
+   "sources": [
+    {
+     "type": "news",
+     "name": "Google News \u2014 IPO / S-1 filings",
+     "title": "A $20M buyback at Liftoff Mobile (Nasdaq: LFTO) hinges on a stockholder\u2019s share sale closing. - Stock Titan",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPM1lrdTFvU0pmR1pNenpGemxrd045UmUzQW9zWWlIdHRFa25YMUZBbUk0RVFSazkwVTU5ZDROc3V6OFJsbkxrVG5NOG5WV201bzNUdkVYekVZS0VrNGV2UW05WWRvSHdrT2NiOWVzcnRXTjBieERLNHpfZ0RlMUM1VEF6Y3hMcTJNTXdDMkY3WWhIRlc5MGJQdC15YklkQVJtNjE0Vjd2NVZVZGR2OUs1dUFHdGdRZGtp?oc=5"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "status": "new",
+   "first_seen": "2026-11-30",
+   "score": 50
+  }
+ ],
+ "provider": "rules",
+ "source_status": {
+  "podcasts": true,
+  "appstore": true,
+  "news": true,
+  "edgar": false,
+  "sec_tickers": false,
+  "google_trends": true
+ },
+ "items_ingested": 73
+}
