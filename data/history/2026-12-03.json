@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-03",
+ "signals": [],
+ "watchlist": [
+  {
+   "trend": "TIP866: Anthropic Stock: Is the Future of AI worth",
+   "why": "Ticker cited in source: \u201cTIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O\u2019\u201d.",
+   "evidence": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O\u2019Malley. Daniel Mahncke and Shawn O\u2019Malley take on Anthropic (NASDAQ: ANT), the first frontier AI lab to open its books to public i",
+   "confidence": 0.5,
+   "item_ids": [
+    "pod:6c4132d1617e17cf"
+   ],
+   "sources": [
+    {
+     "type": "podcast",
+     "name": "We Study Billionaires",
+     "title": "TIP866: Anthropic Stock: Is the Future of AI worth Trillions? w/ Daniel Mahncke & Shawn O\u2019Malley",
+     "url": "https://feeds.megaphone.fm/PPLLC8974708240"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "status": "new",
+   "first_seen": "2026-12-03",
+   "score": 50
+  }
+ ],
+ "provider": "rules",
+ "source_status": {
+  "podcasts": true,
+  "appstore": true,
+  "news": true,
+  "edgar": false,
+  "sec_tickers": false,
+  "google_trends": false
+ },
+ "items_ingested": 71
+}
