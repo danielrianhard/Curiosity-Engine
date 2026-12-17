@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-17",
+ "signals": [],
+ "watchlist": [
+  {
+   "trend": "TIP869: Bending Spoons: The Next Great Software Compounder?",
+   "why": "Ticker cited in source: \u201cTIP869: Bending Spoons: The Next Great Software Compounder? w/ Daniel Mahncke & Shawn O'Ma\u201d.",
+   "evidence": "TIP869: Bending Spoons: The Next Great Software Compounder? w/ Daniel Mahncke & Shawn O'Malley. Daniel Mahncke and Shawn O\u2019Malley take on Bending Spoons (NASDAQ: BSP), the Italian company that has bought forgotten softwa",
+   "confidence": 0.5,
+   "item_ids": [
+    "pod:a2164571902b6663"
+   ],
+   "sources": [
+    {
+     "type": "podcast",
+     "name": "We Study Billionaires",
+     "title": "TIP869: Bending Spoons: The Next Great Software Compounder? w/ Daniel Mahncke & Shawn O'Malley",
+     "url": "https://feeds.megaphone.fm/PPLLC8974708240"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "status": "new",
+   "first_seen": "2026-12-17",
+   "score": 50
+  },
+  {
+   "trend": "Whatnot",
+   "why": "'Whatnot' surfacing in daily inputs (mapped to private company).",
+   "evidence": "App 'Whatnot: Shop, Sell, Connect' by Whatnot Inc. is #29 -> #18 on Apple Top Free Apps (US). Genres: Shopping, Lifestyle.",
+   "confidence": 0.55,
+   "item_ids": [
+    "app:32b68ecf0706fc40"
+   ],
+   "sources": [
+    {
+     "type": "appstore",
+     "name": "Apple Top Free Apps (US)",
+     "title": "Whatnot: Shop, Sell, Connect (#29 -> #18)",
+     "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "first_seen": "2026-11-24",
+   "status": "repeat",
+   "score": 45
+  }
+ ],
+ "provider": "rules",
+ "source_status": {
+  "podcasts": true,
+  "appstore": true,
+  "news": true,
+  "edgar": false,
+  "sec_tickers": false,
+  "google_trends": true
+ },
+ "items_ingested": 69
+}
