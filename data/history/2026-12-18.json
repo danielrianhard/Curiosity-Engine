@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-18",
+ "signals": [],
+ "watchlist": [
+  {
+   "trend": "Could a Reported Request to Withdraw an S-1 Explain Propanc",
+   "why": "Ticker cited in source: \u201cCould a Reported Request to Withdraw an S-1 Explain Propanc Biopharma (NASDAQ:PPCB) Penny \u201d.",
+   "evidence": "Could a Reported Request to Withdraw an S-1 Explain Propanc Biopharma (NASDAQ:PPCB) Penny Stock Gaining 33% Today? - Kalkine. Could a Reported Request to Withdraw an S-1 Explain Propanc Biopharma (NASDAQ:PPCB) Penny Stoc",
+   "confidence": 0.5,
+   "item_ids": [
+    "news:35724cba6c27c4c0"
+   ],
+   "sources": [
+    {
+     "type": "news",
+     "name": "Google News \u2014 IPO / S-1 filings",
+     "title": "Could a Reported Request to Withdraw an S-1 Explain Propanc Biopharma (NASDAQ:PPCB) Penny Stock Gaining 33% Today? - Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZGdTcl9YRjl4ejluYkFiSGR0THR3ak1nUFE0RnNaOTZidkE1RmFIVWhINk5BLWhpMkNINi00Q2FnOEpQbEFiMEd5RFJQV3hDTFpQWEgxalZERzlkcHZKNGNKUW02ZS1WUTI5aGhUTTFDSWw4Ylo2emRRS21YLW5HYlBWclptRUF0a3dLRzNaTXRJVTQyakVJOEpGeVhnZ2VtMDNwcENEMTBScldVTm1BaTBobGhma0o4V00zbGNpZlpxQm1JVlFtMTd1TWM3V1VVOVJsYThEM2c3OHpzZlhKaTJR?oc=5"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "status": "new",
+   "first_seen": "2026-12-18",
+   "score": 50
+  }
+ ],
+ "provider": "rules",
+ "source_status": {
+  "podcasts": true,
+  "appstore": true,
+  "news": true,
+  "edgar": false,
+  "sec_tickers": false,
+  "google_trends": true
+ },
+ "items_ingested": 84
+}
