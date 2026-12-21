@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21",
+ "signals": [],
+ "watchlist": [
+  {
+   "trend": "Quantum Space (NYSE:QSPC) Advances Spacecraft Development",
+   "why": "Ticker cited in source: \u201cQuantum Space (NYSE:QSPC) Advances Spacecraft Development Following Public Market Debut - \u201d.",
+   "evidence": "Quantum Space (NYSE:QSPC) Advances Spacecraft Development Following Public Market Debut - Kalkine. Quantum Space (NYSE:QSPC) Advances Spacecraft Development Following Public Market Debut \u00a0\u00a0 Kalkine",
+   "confidence": 0.5,
+   "item_ids": [
+    "news:6ffb9ac2751d7f91"
+   ],
+   "sources": [
+    {
+     "type": "news",
+     "name": "Google News \u2014 IPO / S-1 filings",
+     "title": "Quantum Space (NYSE:QSPC) Advances Spacecraft Development Following Public Market Debut - Kalkine",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWFEwbUozdkFhYzg0ZF96Szd6UGQxRTZwM0hBM3NNQVU0dktPZmRyejdYbTFybEpyZHhIM1JfTXM3X1N3bV9FWHhQbUtwUHp1c1hoTlBaQVhiZHBRSjZ4ZDhmenZadnNzQ0ZwNEhrUjFJNGdVZmVwVHpEWVIwQlhtam1uWERmMUZVSF9taGdIUk54dzZoUFBlbl9DVEQ4bVhBaEM5ZUVxYXJHZDhRdllKd3pWSjZtTGdqQjZUbERDUTFPQQ?oc=5"
+    }
+   ],
+   "ticker": null,
+   "company": null,
+   "exchange": "",
+   "method": "",
+   "watchlist": true,
+   "status": "new",
+   "first_seen": "2026-12-21",
+   "score": 50
+  }
+ ],
+ "provider": "rules",
+ "source_status": {
+  "podcasts": true,
+  "appstore": true,
+  "news": true,
+  "edgar": false,
+  "sec_tickers": false,
+  "google_trends": false
+ },
+ "items_ingested": 71
+}
